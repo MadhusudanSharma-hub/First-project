@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/File_Encryption_Decryption_System.html"
+    }
+  ]
+}
